@@ -1,0 +1,10 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  2487  100  2487    0     0  12599      0 --:--:-- --:--:-- --:--:-- 12560
+debconf: 无法初始化前端界面：Dialog
+debconf: (对话框界面要求屏幕画面必须为至少 13 行高及 31 列宽.)
+debconf: 返回前端界面：Readline
+debconf: 无法初始化前端界面：Dialog
+debconf: (对话框界面要求屏幕画面必须为至少 13 行高及 31 列宽.)
+debconf: 返回前端界面：Readline
+Ok. The installation is complete. Press any key to exit...
